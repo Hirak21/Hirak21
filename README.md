@@ -1,143 +1,129 @@
 <div align="center">
 
-# Hirakjyoti Nath
+# Hirakjyoti Nath **(Hrk)**
 
-### Independent builder. Technology explorer. Future innovator.
+### Independent Builder · Software Developer · Founder, North East Tech Studio
 
-*Exploring blockchain, cryptocurrency, cryptography, and the systems shaping tomorrow.*
+**Building practical software. Exploring ambitious ideas. Turning concepts into technology.**
+
+I'm an independent builder from Assam, India, creating useful digital products, exploring emerging technologies, and developing original ideas.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Hirak21-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Hirak21)
-[![Profile Views](https://komarev.com/ghpvc/?username=Hirak21&color=58A6FF&style=flat-square&label=Profile+Views)](https://github.com/Hirak21)
+[![North East Tech Studio](https://img.shields.io/badge/North_East-Tech_Studio-2F81F7?style=flat-square&logo=codeforces&logoColor=white)](https://github.com/Hirak21)
 
 </div>
 
 ---
 
-## About
+## About Me
 
-I’m an independent learner focused on turning curiosity into understanding—and understanding into original projects.
+I work across software engineering, product development, blockchain, cryptography, and independent research.
 
-My interests span:
+- Founder of **North East Tech Studio**
+- Building practical solutions for businesses and everyday problems
+- Exploring blockchain, cryptocurrency, cryptography, and decentralized systems
+- Interested in full-stack development, automation, and intelligent systems
+- Developing original technology concepts and independent projects
 
-- **Blockchain** and decentralized digital systems
-- **Cryptocurrency** and crypto-native ideas
-- **Cryptography** and secure communication
-- **Software development** and modern digital infrastructure
-- **Independent idea development** and original innovation
-
-I’m at the beginning of building in public: learning continuously, experimenting carefully, and developing ideas with the ambition to turn them into meaningful technology.
-
-I am not presenting myself as an established professional or claiming mastery. This profile documents growth, exploration, and the process of transforming concepts into considered, real-world work.
+> Technology should be more than code. It should solve problems, create opportunities, and make meaningful things possible.
 
 ---
 
-## Fields of Exploration
+## Selected Projects
 
-<div align="center">
+### Acryptoman
 
-![Blockchain](https://img.shields.io/badge/Blockchain-Exploring-2F81F7?style=for-the-badge&logo=bitcoin&logoColor=white)
-![Cryptocurrency](https://img.shields.io/badge/Cryptocurrency-Exploring-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white)
-![Cryptography](https://img.shields.io/badge/Cryptography-Exploring-6C63FF?style=for-the-badge&logo=gnupg&logoColor=white)
-![Software Development](https://img.shields.io/badge/Software_Development-Learning-58A6FF?style=for-the-badge&logo=codeium&logoColor=white)
-![Digital Systems](https://img.shields.io/badge/Digital_Systems-Exploring-00ADD8?style=for-the-badge&logo=proton&logoColor=white)
+Personal brand and web presence.
 
-</div>
-
-> These areas represent my interests and learning direction, not claimed expertise or production experience.
+[![Explore Repository](https://img.shields.io/badge/Explore-Repository-58A6FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hirak21/acryptoman.)
 
 ---
 
-## Original Concepts & Innovation
+### Room Status Dashboard
 
-My long-term work is guided by a growing portfolio of original concepts. These ideas represent areas I intend to explore, refine, and potentially develop as real-world projects.
+A real-time room management and availability dashboard designed for guest houses.
 
-### Acryptofile
+- Front-desk and owner dashboards
+- Real-time room status synchronization
+- Room management and activity history
+- Mobile-first interface
 
-**A Crypto File Concept**
+**Technologies:** `React` · `Vite` · `Firebase` · `Tailwind CSS`
 
-Acryptofile is my original crypto-related concept. It represents my interest in combining software development with crypto and blockchain thinking.
-
-- **Status:** 🟡 Concept and vision
-- **Description:** *Add the original purpose and core idea when it is defined.*
-- **Current Stage:** Vision and continued exploration
-- **Future Development:** *Technical direction, features, architecture, and implementation to be determined.*
-- **Repository:** *Not available yet*
+[![Explore Repository](https://img.shields.io/badge/Explore-Repository-58A6FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hirak21/RoomOperationDashboard)
 
 ---
 
-### N.E.T.S.
+### Crypto Trading Bot
 
-**Original Concept**
+An experimental cryptocurrency trading system featuring automated market scanning, multiple strategies, risk management, and a monitoring dashboard.
 
-N.E.T.S. is one of the original concepts in my broader innovation portfolio.
+- Python-based trading engine
+- Adaptive market scanning
+- Strategy and signal analysis
+- Risk management and trade monitoring
+- React dashboard
 
-- **Status:** 🟡 Concept and vision
-- **Description:** *Add an accurate, concise description of the concept.*
-- **Current Stage:** Vision and continued exploration
-- **Future Development:** *Purpose, scope, features, and technical direction to be defined.*
-- **Repository:** *Not available yet*
+**Technologies:** `Python` · `React` · `TypeScript`
 
----
-
-### Aagomon
-
-**Original Concept**
-
-Aagomon is one of the original ideas I am developing as part of my broader creative and technology vision.
-
-- **Status:** 🟡 Concept and vision
-- **Description:** *Add an accurate, concise description of the concept.*
-- **Current Stage:** Vision and continued exploration
-- **Future Development:** *Purpose, scope, features, and technical direction to be defined.*
-- **Repository:** *Not available yet*
+[![Explore Repository](https://img.shields.io/badge/Explore-Repository-58A6FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hirak21/crypto-trading-bot-dashboard)
 
 ---
 
-### Maati
+### Personal Portfolio
 
-**Original Concept**
+A personal portfolio documenting my work and development journey.
 
-Maati is one of the original concepts I intend to refine and explore through future work.
-
-- **Status:** 🟡 Concept and vision
-- **Description:** *Add an accurate, concise description of the concept.*
-- **Current Stage:** Vision and continued exploration
-- **Future Development:** *Purpose, scope, features, and technical direction to be defined.*
-- **Repository:** *Not available yet*
+[![Explore Repository](https://img.shields.io/badge/Explore-Repository-58A6FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hirak21/Portfolio)
 
 ---
 
-## Concept Portfolio
+## Original Concepts & Independent Innovation
 
-| Concept | Identity | Status | Next Step |
-|---|---|---|---|
-| **Acryptofile** | Crypto-related original concept | 🟡 Concept | Define the project vision |
-| **N.E.T.S.** | Original idea | 🟡 Concept | Define the purpose and scope |
-| **Aagomon** | Original idea | 🟡 Concept | Define the purpose and scope |
-| **Maati** | Original idea | 🟡 Concept | Define the purpose and scope |
+My work extends beyond conventional software projects into a portfolio of independent ideas with room to evolve.
 
-> A concept is not presented as a finished product or a claimed implementation. Its details will evolve as the idea becomes clearer.
+| Concept | Direction |
+|---|---|
+| **Acryptofile** | Original crypto and blockchain-focused concept |
+| **N.E.T.S.** | Independent original concept |
+| **Aagomon** | Independent original concept |
+| **Maati** | Independent original concept |
+
+These concepts are part of a broader vision to explore possibilities through independent thinking, research, experimentation, and technology.
+
+> These ideas are currently at the concept stage; descriptions, architecture, features, and implementation details will evolve as the projects are developed.
 
 ---
 
-## Development Direction
+## Areas of Exploration
 
-```text
-01  Understand the fundamentals
-02  Explore ideas independently
-03  Refine concepts with clear purpose
-04  Experiment through practical implementation
-05  Build, document, and improve iteratively
-```
+- Blockchain and decentralized technologies
+- Cryptocurrency and digital systems
+- Cryptography and information security
+- Full-stack software development
+- Product engineering
+- Automation and intelligent systems
+- Original technology concepts
 
-### Current Focus
+---
 
-- Strengthening my software development foundation
-- Learning the principles behind blockchain and decentralized systems
-- Studying cryptography and secure digital thinking
-- Refining **Acryptofile**
-- Exploring and documenting **N.E.T.S.**, **Aagomon**, and **Maati**
-- Turning original ideas into thoughtful, practical work over time
+## Technologies
+
+### Languages & Development
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Frameworks & Tools
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=0A192F)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
@@ -149,39 +135,30 @@ Maati is one of the original concepts I intend to refine and explore through fut
 
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hirak21&layout=compact&theme=github_dark&hide_border=true&langs_count=6)](https://github.com/anuraghazra/github-readme-stats)
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Hirak21&theme=github-dark-blue&hide_border=true)](https://git.io/streak-stats)
-
 </div>
 
 ---
 
-## Builder’s Mindset
+## Current Direction
 
-```text
-Curiosity creates possibility.
-Independent thinking gives an idea direction.
-Experimentation turns uncertainty into understanding.
-Building transforms concepts into reality.
-```
-
-I’m not focused on merely replicating familiar projects. My goal is to develop a thoughtful body of work—one where independent ideas, continuous learning, and careful implementation grow together.
+- Developing practical software products
+- Strengthening software engineering foundations
+- Exploring decentralized technologies and cryptographic systems
+- Refining original concepts into clearly defined projects
+- Building technology with practical and long-term value
 
 ---
 
 ## Connect
 
-Confirmed social links have not been provided yet.
-
-- [GitHub](https://github.com/Hirak21)
-- LinkedIn: *Add profile URL*
-- Email: *Add contact email*
-- Portfolio: *Add website URL*
-- Other platform: *Add profile URL*
+- **GitHub:** [@Hirak21](https://github.com/Hirak21)
+- **Personal Brand:** [Acryptoman](https://github.com/Hirak21/acryptoman.)
+- **Organization:** North East Tech Studio
 
 ---
 
 <div align="center">
 
-**Original ideas. Independent thinking. Technology with purpose.**
+### Think independently. Build purposefully. Create what doesn't exist yet.
 
 </div>
