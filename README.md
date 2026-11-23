@@ -31,11 +31,52 @@ I work across software engineering, product development, blockchain, cryptograph
 
 ## Selected Projects
 
+### AAGOMON — Hospitality Operations Software
+
+Modern hospitality operations software for hotels and guest houses. AAGOMON brings reservations, room management, housekeeping, billing, and daily operations into a unified workflow.
+
+**Direction:** Product development and pilot validation
+
+[![Explore Repository](https://img.shields.io/badge/Explore-Repository-58A6FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hirak21/AAGOMON-H-OS)
+
+---
+
 ### Acryptoman
 
-Personal brand and web presence.
+My personal brand and web presence, built as a central destination for my work and development journey.
 
 [![Explore Repository](https://img.shields.io/badge/Explore-Repository-58A6FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hirak21/acryptoman.)
+
+---
+
+### Maati
+
+A locally rooted egg venture exploring farm-to-doorstep commerce, product quality, subscriptions, customer trust, and community-first distribution.
+
+**Direction:** Early-stage business validation
+
+[![Concept](https://img.shields.io/badge/Status-Early_Stage-6C63FF?style=for-the-badge&logo=leaflet&logoColor=white)](#)
+
+---
+
+### zG — The Generational Era
+
+A human-potential initiative for creators, innovators, thinkers, and doers—focused on learning, collaboration, creativity, and meaningful action.
+
+**Direction:** Early-stage vision and initiative building
+
+[![Explore Repository](https://img.shields.io/badge/Explore-Repository-58A6FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hirak21/zG-The-Generational-Era)
+[![Waitlist](https://img.shields.io/badge/Visit-Waitlist-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/Hirak21/zG-Era-Gen)
+
+---
+
+### Invento
+
+Inventory and business-operations software covering purchasing, stock, sales, recipes, expenses, and practical workflow management for retail and restaurant businesses.
+
+**Technologies:** `Python` · Business operations · Inventory management
+
+[![Explore Repository](https://img.shields.io/badge/Explore-Repository-58A6FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hirak21/Invento)
 
 ---
 
