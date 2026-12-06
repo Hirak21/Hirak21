@@ -4,7 +4,7 @@
 
 Building practical software, intelligent systems, and technology-driven ventures from Northeast India.
 
-[GitHub](https://github.com/Hirak21) · [X / Twitter](https://x.com/Hrkjn_x) · [Portfolio](https://github.com/Hirak21/Portfolio)
+[GitHub](https://github.com/Hirak21) · [X / Twitter](https://x.com/Hrkjn_x) · [Portfolio](https://hirak21.github.io/Portfolio/)
 
 ---
 
