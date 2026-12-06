@@ -1,141 +1,106 @@
-<div align="center">
+# Hirakjyoti Nath | HRK
 
-# Hirakjyoti Nath
+**Builder · Founder · Technology Entrepreneur**
 
-### Builder · Founder · Technology Entrepreneur
+Building practical software, intelligent systems, and technology-driven ventures from Northeast India.
 
-**I build practical software, explore emerging technology, and turn ideas into systems people can use.**
-
-Assam, India · Software · Entrepreneurship · Human Potential
-
-[![GitHub](https://img.shields.io/badge/GitHub-Hirak21-181717?style=flat-square&logo=github)](https://github.com/Hirak21)
-
-</div>
+[GitHub](https://github.com/Hirak21) · [X / Twitter](https://x.com/Hrkjn_x) · [Portfolio](https://github.com/Hirak21/Portfolio)
 
 ---
 
-## About
+## About Me
 
-I'm Hirakjyoti — an independent software builder and early-stage technology entrepreneur from Northeast India.
+I'm a self-taught software developer, independent builder, and early-stage technology entrepreneur from Assam, India.
 
-I work at the intersection of software engineering, product development, and entrepreneurship. My focus is on building useful technology: software that improves how businesses operate, platforms that help people learn and create, and experiments that explore what emerging technologies can make possible.
+My work sits at the intersection of software engineering, entrepreneurship, artificial intelligence, and human potential.
 
-I move between understanding problems, designing solutions, writing code, testing with real users, and building the business around a product. I value practical progress over hype, and I try to be clear about the difference between something that's built, something in development, and an idea still being explored.
+I'm interested in building technology that solves real problems, improves human capabilities, and creates sustainable economic value.
 
-## Building & working on
+I work across the entire product lifecycle — from problem discovery and system architecture to development, deployment, and business validation.
 
-### Software and platforms
+## What I'm Building
 
-| Project | What it is | Current direction |
-|---|---|---|
-| **AAGOMON-H-OS** | A modern hospitality operations platform for hotels and guest houses, bringing reservations, room operations, housekeeping, billing, services, and reporting into one workflow. | Product development and pilot validation |
-| **Acryptoman** | My personal brand and web presence for my work, ideas, and development journey. | Built and evolving |
-| **Invento** | Inventory and business-operations software covering purchasing, stock, sales, recipes, expenses, and operating workflows. | Active development |
-| **Maati (মাটি)** | A locally rooted farm-to-doorstep egg venture exploring product quality, customer trust, subscriptions, and community-first commerce. | Early-stage business validation |
-| **zG — The Generational Era** | A long-term human-potential initiative for creators, innovators, thinkers, and doers, focused on learning, collaboration, and meaningful action. | Early-stage vision and initiative building |
+### Aagomon — Hospitality Operations Software
 
-### Selected projects
+A practical hospitality management platform designed for independent hotels, guest houses, and homestays.
 
-#### AAGOMON-H-OS
+- Property and room operations
+- Guest check-in and checkout
+- Housekeeping and billing
+- Business reporting and operational insights
+- Exploring intelligent workflow automation
 
-Hospitality operations software for hotels and guest houses.
+**Status:** Product development and pilot validation.
 
-[Explore Repository](https://github.com/Hirak21/AAGOMON-H-OS)
+[Explore Public Website Repository](https://github.com/Hirak21/Aagomon-official-site)
 
-#### Acryptoman
+### North East Tech Studio — NETS
 
-Personal brand and web presence.
+A technology and digital growth studio helping businesses modernize their operations, establish their digital presence, and adopt practical software solutions.
 
-[Explore Repository](https://github.com/Hirak21/acryptoman.)
+**Focus:** Business software, web engineering, automation, and digital transformation.
 
-#### Invento
+[Explore Studio Repository](https://github.com/Hirak21/NILACHAL-TECH-SOLUTIONS)
 
-Inventory and business-operations software for retail and restaurant workflows.
+## Selected Engineering Projects
 
-[Explore Repository](https://github.com/Hirak21/Invento)
+| Project | Description |
+|---|---|
+| [WebForge Engine](https://github.com/Hirak21/webforge-engine-public) | An open-source autonomous web engineering harness with specialist agents, file-backed orchestration, creative direction, technical SEO, and deterministic browser verification. |
+| [RepoScore](https://github.com/Hirak21/RepoScore) | Evidence-based repository auditing with sandboxed execution, security analysis, reproducible findings, and production-readiness assessments. |
+| [AURA OS](https://github.com/Hirak21/AURA) | An adaptive learning and innovation workspace connecting conceptual understanding, practical projects, mentorship, and organizational operations. |
+| [Invento](https://github.com/Hirak21/Invento) | Inventory, sales, purchasing, expenses, and business operations management for retail and restaurant workflows. |
+| **SkillBridge** | An in-development capability verification system exploring how people can learn, build, demonstrate, and transfer skills in an AI-driven world. |
 
-#### Maati (মাটি)
+## Technology Stack
 
-A locally rooted farm-to-doorstep venture.
+| Domain | Technologies |
+|---|---|
+| Languages | JavaScript, TypeScript, Python, SQL |
+| Frontend | React, Next.js, Vite, Tailwind CSS |
+| Backend | Node.js, FastAPI, REST APIs |
+| Databases & Services | SQLite, MongoDB, Firebase |
+| Infrastructure | Linux, Docker, GitHub Actions, Cloud Services |
+| Creative Engineering | Three.js, React Three Fiber, Motion |
+| AI Engineering | Agent orchestration, LLM integration, local models, automated workflows, evaluation systems |
 
-The public repository is not yet available.
+**Development environment:** Arch Linux / Omarchy
 
-#### zG — The Generational Era
+## Research & Exploration
 
-A human-potential initiative and long-term vision.
+I'm particularly interested in:
 
-[Explore Repository](https://github.com/Hirak21/zG-The-Generational-Era)
+- Agentic AI and autonomous systems
+- Local-first AI and personal computing
+- Evidence-based software engineering
+- Human intelligence, metacognition, and learning systems
+- Decentralized technologies and cryptography
+- Human–AI collaboration
 
-### Ventures and initiatives
+### Experimental Initiatives
 
-| Venture | Purpose | Current direction |
-|---|---|---|
-| **NETS — North East Tech Studio** | A digital-growth and technology studio helping businesses improve their online presence, operations, and use of practical software. | Client work and business development |
-| **Maati (মাটি)** | A locally rooted egg venture built around product quality, customer trust, subscriptions, and community-first commerce. | Early-stage business validation |
-| **zG — The Generational Era** | A long-term human-potential initiative focused on learning, collaboration, creativity, and meaningful action. | Early-stage vision and initiative building |
+**Hi'Rux** — Exploring a personal agentic operating layer for learning, reasoning, automation, and productivity.
 
-## Research and long-term explorations
+**[zG-Era — The Generational Era](https://github.com/Hirak21/zG-Era-Gen)** — A long-term initiative to empower a generation of creators, innovators, thinkers, and doers while preserving cultural identity and encouraging meaningful collaboration.
 
-Not every idea is a product yet. These are areas I want to investigate carefully, validate, and develop only when the problem and opportunity are clear.
+## Engineering Philosophy
 
-- **AcryptoFile (ACF)** — A blockchain-oriented concept exploring more secure and accessible digital transactions for local communities. The early direction includes research around the NEAR Protocol. Product design, architecture, and implementation remain to be validated.
-- **Hi'Rux** — An exploration of a personal agentic operating layer for learning, planning, and getting work done, with an interest in local-first AI and personal automation.
-- **Human Potential OS** — The broader zG-Era direction: connecting learning, creativity, collaboration, and civic participation with real-world action.
-- **Blockchain, cryptography, and decentralized systems** — Ongoing technical exploration, with an emphasis on practical use cases rather than speculation.
+**Understand → Design → Build → Verify → Ship → Learn**
 
-## How I build
+- Solve real problems before adding complexity.
+- Build useful systems, not just impressive demonstrations.
+- Prefer evidence over assumptions.
+- Treat AI as a capability multiplier, not a replacement for understanding.
+- Release, measure, learn, and improve continuously.
 
-```text
-Understand the real problem
-          ↓
-Talk to the people experiencing it
-          ↓
-Define the smallest useful solution
-          ↓
-Build and test a working version
-          ↓
-Release, learn, and improve
-```
+## Open to Collaboration
 
-I believe good technology should be understandable, useful, responsible, and grounded in real needs. I prefer shipping a focused version and learning from evidence over endlessly polishing an untested idea.
+I'm interested in collaborating with developers, researchers, founders, and creators working on practical AI systems, developer infrastructure, business software, and meaningful technology.
 
-## Technologies
-
-My toolkit changes with the problem. Technologies I have worked with or explored include:
-
-- **Languages:** JavaScript, TypeScript, Python, SQL
-- **Frontend:** React, HTML, CSS, Tailwind CSS
-- **Backend:** FastAPI, Node.js, REST APIs
-- **Data:** MongoDB, SQLite
-- **Tools and platforms:** Git, GitHub Actions, Linux
-- **Exploration:** AI agents, local language models, automation, blockchain, cryptography, and decentralized systems
-
-This is a working toolkit, not a claim of equal depth across every technology.
-
-## GitHub activity
-
-<div align="center">
-
-[![Hirakjyoti's GitHub stats](https://github-readme-stats.vercel.app/api?username=Hirak21&show_icons=true&hide_border=true&theme=transparent)](https://github.com/Hirak21)
-
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hirak21&layout=compact&hide_border=true&theme=transparent)](https://github.com/Hirak21)
-
-</div>
-
-## Find my work
-
-- **GitHub:** [@Hirak21](https://github.com/Hirak21)
-- **AAGOMON-H-OS:** [github.com/Hirak21/AAGOMON-H-OS](https://github.com/Hirak21/AAGOMON-H-OS)
-- **Acryptoman:** [github.com/Hirak21/acryptoman.](https://github.com/Hirak21/acryptoman.)
-- **Invento:** [github.com/Hirak21/Invento](https://github.com/Hirak21/Invento)
-- **zG — The Generational Era:** [github.com/Hirak21/zG-The-Generational-Era](https://github.com/Hirak21/zG-The-Generational-Era)
-
-I'll add direct links to other project repositories and professional profiles as those URLs are confirmed and ready to share.
+Connect with me on [X](https://x.com/Hrkjn_x) or explore my [GitHub repositories](https://github.com/Hirak21?tab=repositories).
 
 ---
 
-<div align="center">
+*Build with curiosity. Engineer with purpose. Create meaningful value.*
 
-*Build with curiosity. Work with purpose. Make it useful.*
-
-</div>
+**Building from Northeast India, for the world.**
